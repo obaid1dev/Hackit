@@ -28,7 +28,7 @@ It never invents past winners. Every cited project comes with a URL, and the ski
 Copy the skill folder into your skills directory:
 
 ```bash
-git clone https://github.com/obaid1dev/hackathon-idea-finder.git
+git clone https://github.com/obaid1dev/Hackit
 mkdir -p ~/.claude/skills
 cp -r hackathon-idea-finder/skills/hackathon-idea-finder ~/.claude/skills/
 ```
